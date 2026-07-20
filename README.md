@@ -6,10 +6,21 @@
 ![Status](https://img.shields.io/badge/Status-MVP%20Functional-success?style=for-the-badge)
 
 > **SaclayInTouch** est un réseau social universitaire conçu pour connecter les étudiants entre eux. Développé en PHP natif, ce projet met l'accent sur une architecture modulaire et une gestion optimisée des ressources.
-<img width="452" height="247" alt="image" src="https://github.com/user-attachments/assets/4af8d7ba-97b6-4dd1-9707-addf1120d062" />
-<img width="452" height="247" alt="image" src="https://github.com/user-attachments/assets/2bf53e00-51ef-49ed-8c3d-7903025a6f37" />
-
 ---
+## 📸 Aperçu de l'application
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/4af8d7ba-97b6-4dd1-9707-addf1120d062" width="450"/><br>
+      <b>🏠 Page d'accueil</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/2bf53e00-51ef-49ed-8c3d-7903025a6f37" width="450"/><br>
+      <b>👤 Profil utilisateur</b>
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Fonctionnalités Clés
 
