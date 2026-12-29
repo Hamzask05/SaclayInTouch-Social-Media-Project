@@ -6,8 +6,8 @@ A social network for university students, with profiles, posts, photos and comme
 
 <table>
   <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/4af8d7ba-97b6-4dd1-9707-addf1120d062" width="450" alt="User profile page"/><br>Profile</td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/2bf53e00-51ef-49ed-8c3d-7903025a6f37" width="450" alt="News feed page"/><br>Feed</td>
+    <td align="center"><img src="docs/profile.png" width="450" alt="User profile page"/><br>Profile</td>
+    <td align="center"><img src="docs/feed.png" width="450" alt="News feed page"/><br>Feed</td>
   </tr>
 </table>
 
